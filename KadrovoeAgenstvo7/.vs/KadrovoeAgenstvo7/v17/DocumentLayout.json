@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\BackUp\\Projects\\KadrovoeAgenstvo7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F2D38892-8DDF-46B2-81BA-39F6C271D5AE}|KadrovoeAgenstvo7\\KadrovoeAgenstvo7.csproj|E:\\BackUp\\Projects\\KadrovoeAgenstvo7\\kadrovoeagenstvo7\\company.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F2D38892-8DDF-46B2-81BA-39F6C271D5AE}|KadrovoeAgenstvo7\\KadrovoeAgenstvo7.csproj|solutionrelative:kadrovoeagenstvo7\\company.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2D38892-8DDF-46B2-81BA-39F6C271D5AE}|KadrovoeAgenstvo7\\KadrovoeAgenstvo7.csproj|E:\\BackUp\\Projects\\KadrovoeAgenstvo7\\kadrovoeagenstvo7\\chatts.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F2D38892-8DDF-46B2-81BA-39F6C271D5AE}|KadrovoeAgenstvo7\\KadrovoeAgenstvo7.csproj|solutionrelative:kadrovoeagenstvo7\\chatts.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2D38892-8DDF-46B2-81BA-39F6C271D5AE}|KadrovoeAgenstvo7\\KadrovoeAgenstvo7.csproj|e:\\backup\\projects\\kadrovoeagenstvo7\\kadrovoeagenstvo7\\chatt.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F2D38892-8DDF-46B2-81BA-39F6C271D5AE}|KadrovoeAgenstvo7\\KadrovoeAgenstvo7.csproj|solutionrelative:kadrovoeagenstvo7\\chatt.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2D38892-8DDF-46B2-81BA-39F6C271D5AE}|KadrovoeAgenstvo7\\KadrovoeAgenstvo7.csproj|E:\\BackUp\\Projects\\KadrovoeAgenstvo7\\kadrovoeagenstvo7\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F2D38892-8DDF-46B2-81BA-39F6C271D5AE}|KadrovoeAgenstvo7\\KadrovoeAgenstvo7.csproj|solutionrelative:kadrovoeagenstvo7\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2D38892-8DDF-46B2-81BA-39F6C271D5AE}|KadrovoeAgenstvo7\\KadrovoeAgenstvo7.csproj|E:\\BackUp\\Projects\\KadrovoeAgenstvo7\\kadrovoeagenstvo7\\registration.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F2D38892-8DDF-46B2-81BA-39F6C271D5AE}|KadrovoeAgenstvo7\\KadrovoeAgenstvo7.csproj|solutionrelative:kadrovoeagenstvo7\\registration.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2D38892-8DDF-46B2-81BA-39F6C271D5AE}|KadrovoeAgenstvo7\\KadrovoeAgenstvo7.csproj|E:\\BackUp\\Projects\\KadrovoeAgenstvo7\\kadrovoeagenstvo7\\registration_rabotodatel.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F2D38892-8DDF-46B2-81BA-39F6C271D5AE}|KadrovoeAgenstvo7\\KadrovoeAgenstvo7.csproj|solutionrelative:kadrovoeagenstvo7\\registration_rabotodatel.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2D38892-8DDF-46B2-81BA-39F6C271D5AE}|KadrovoeAgenstvo7\\KadrovoeAgenstvo7.csproj|E:\\BackUp\\Projects\\KadrovoeAgenstvo7\\kadrovoeagenstvo7\\registration_soisc.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F2D38892-8DDF-46B2-81BA-39F6C271D5AE}|KadrovoeAgenstvo7\\KadrovoeAgenstvo7.csproj|solutionrelative:kadrovoeagenstvo7\\registration_soisc.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2D38892-8DDF-46B2-81BA-39F6C271D5AE}|KadrovoeAgenstvo7\\KadrovoeAgenstvo7.csproj|E:\\BackUp\\Projects\\KadrovoeAgenstvo7\\kadrovoeagenstvo7\\resume.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F2D38892-8DDF-46B2-81BA-39F6C271D5AE}|KadrovoeAgenstvo7\\KadrovoeAgenstvo7.csproj|solutionrelative:kadrovoeagenstvo7\\resume.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2D38892-8DDF-46B2-81BA-39F6C271D5AE}|KadrovoeAgenstvo7\\KadrovoeAgenstvo7.csproj|E:\\BackUp\\Projects\\KadrovoeAgenstvo7\\kadrovoeagenstvo7\\soiscatell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F2D38892-8DDF-46B2-81BA-39F6C271D5AE}|KadrovoeAgenstvo7\\KadrovoeAgenstvo7.csproj|solutionrelative:kadrovoeagenstvo7\\soiscatell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2D38892-8DDF-46B2-81BA-39F6C271D5AE}|KadrovoeAgenstvo7\\KadrovoeAgenstvo7.csproj|E:\\BackUp\\Projects\\KadrovoeAgenstvo7\\kadrovoeagenstvo7\\company_provile.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F2D38892-8DDF-46B2-81BA-39F6C271D5AE}|KadrovoeAgenstvo7\\KadrovoeAgenstvo7.csproj|solutionrelative:kadrovoeagenstvo7\\company_provile.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Chatt.xaml",
+              "DocumentMoniker": "E:\\BackUp\\Projects\\KadrovoeAgenstvo7\\KadrovoeAgenstvo7\\Chatt.xaml",
+              "RelativeDocumentMoniker": "KadrovoeAgenstvo7\\Chatt.xaml",
+              "ToolTip": "E:\\BackUp\\Projects\\KadrovoeAgenstvo7\\KadrovoeAgenstvo7\\Chatt.xaml",
+              "RelativeToolTip": "KadrovoeAgenstvo7\\Chatt.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-19T15:04:10.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Chatts.xaml",
+              "DocumentMoniker": "E:\\BackUp\\Projects\\KadrovoeAgenstvo7\\KadrovoeAgenstvo7\\Chatts.xaml",
+              "RelativeDocumentMoniker": "KadrovoeAgenstvo7\\Chatts.xaml",
+              "ToolTip": "E:\\BackUp\\Projects\\KadrovoeAgenstvo7\\KadrovoeAgenstvo7\\Chatts.xaml",
+              "RelativeToolTip": "KadrovoeAgenstvo7\\Chatts.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-19T15:04:10.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Company.xaml",
+              "DocumentMoniker": "E:\\BackUp\\Projects\\KadrovoeAgenstvo7\\KadrovoeAgenstvo7\\Company.xaml",
+              "RelativeDocumentMoniker": "KadrovoeAgenstvo7\\Company.xaml",
+              "ToolTip": "E:\\BackUp\\Projects\\KadrovoeAgenstvo7\\KadrovoeAgenstvo7\\Company.xaml",
+              "RelativeToolTip": "KadrovoeAgenstvo7\\Company.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-19T15:04:10.672Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Company_Provile.xaml",
+              "DocumentMoniker": "E:\\BackUp\\Projects\\KadrovoeAgenstvo7\\KadrovoeAgenstvo7\\Company_Provile.xaml",
+              "RelativeDocumentMoniker": "KadrovoeAgenstvo7\\Company_Provile.xaml",
+              "ToolTip": "E:\\BackUp\\Projects\\KadrovoeAgenstvo7\\KadrovoeAgenstvo7\\Company_Provile.xaml",
+              "RelativeToolTip": "KadrovoeAgenstvo7\\Company_Provile.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-19T15:04:10.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Soiscatell.xaml",
+              "DocumentMoniker": "E:\\BackUp\\Projects\\KadrovoeAgenstvo7\\KadrovoeAgenstvo7\\Soiscatell.xaml",
+              "RelativeDocumentMoniker": "KadrovoeAgenstvo7\\Soiscatell.xaml",
+              "ToolTip": "E:\\BackUp\\Projects\\KadrovoeAgenstvo7\\KadrovoeAgenstvo7\\Soiscatell.xaml",
+              "RelativeToolTip": "KadrovoeAgenstvo7\\Soiscatell.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-19T15:04:10.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Resume.xaml",
+              "DocumentMoniker": "E:\\BackUp\\Projects\\KadrovoeAgenstvo7\\KadrovoeAgenstvo7\\Resume.xaml",
+              "RelativeDocumentMoniker": "KadrovoeAgenstvo7\\Resume.xaml",
+              "ToolTip": "E:\\BackUp\\Projects\\KadrovoeAgenstvo7\\KadrovoeAgenstvo7\\Resume.xaml",
+              "RelativeToolTip": "KadrovoeAgenstvo7\\Resume.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-19T15:04:10.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Registration_Soisc.xaml",
+              "DocumentMoniker": "E:\\BackUp\\Projects\\KadrovoeAgenstvo7\\KadrovoeAgenstvo7\\Registration_Soisc.xaml",
+              "RelativeDocumentMoniker": "KadrovoeAgenstvo7\\Registration_Soisc.xaml",
+              "ToolTip": "E:\\BackUp\\Projects\\KadrovoeAgenstvo7\\KadrovoeAgenstvo7\\Registration_Soisc.xaml",
+              "RelativeToolTip": "KadrovoeAgenstvo7\\Registration_Soisc.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-19T15:04:10.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Registration_Rabotodatel.xaml",
+              "DocumentMoniker": "E:\\BackUp\\Projects\\KadrovoeAgenstvo7\\KadrovoeAgenstvo7\\Registration_Rabotodatel.xaml",
+              "RelativeDocumentMoniker": "KadrovoeAgenstvo7\\Registration_Rabotodatel.xaml",
+              "ToolTip": "E:\\BackUp\\Projects\\KadrovoeAgenstvo7\\KadrovoeAgenstvo7\\Registration_Rabotodatel.xaml",
+              "RelativeToolTip": "KadrovoeAgenstvo7\\Registration_Rabotodatel.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-19T15:04:10.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Registration.xaml",
+              "DocumentMoniker": "E:\\BackUp\\Projects\\KadrovoeAgenstvo7\\KadrovoeAgenstvo7\\Registration.xaml",
+              "RelativeDocumentMoniker": "KadrovoeAgenstvo7\\Registration.xaml",
+              "ToolTip": "E:\\BackUp\\Projects\\KadrovoeAgenstvo7\\KadrovoeAgenstvo7\\Registration.xaml",
+              "RelativeToolTip": "KadrovoeAgenstvo7\\Registration.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-19T15:04:10.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "E:\\BackUp\\Projects\\KadrovoeAgenstvo7\\KadrovoeAgenstvo7\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "KadrovoeAgenstvo7\\MainWindow.xaml",
+              "ToolTip": "E:\\BackUp\\Projects\\KadrovoeAgenstvo7\\KadrovoeAgenstvo7\\MainWindow.xaml",
+              "RelativeToolTip": "KadrovoeAgenstvo7\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-19T15:04:10.676Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="Хранилище KadrovoeAgenstvoModel" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityType Name="Chat">
+    <Key>
+      <PropertyRef Name="Chat_Id" />
+    </Key>
+    <Property Name="Chat_Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Chats_Id" Type="int" Nullable="false" />
+    <Property Name="Chat_Robo" Type="nvarchar(max)" />
+    <Property Name="Chat_Soisc" Type="nvarchar(max)" />
+  </EntityType>
+  <EntityType Name="Chats">
+    <Key>
+      <PropertyRef Name="Chats_Id" />
+    </Key>
+    <Property Name="Chats_Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Soiscatel_Id" Type="int" Nullable="false" />
+    <Property Name="Robotodatel_Id" Type="int" Nullable="false" />
+    <Property Name="Chats_Name" Type="nvarchar(max)" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Order">
+    <Key>
+      <PropertyRef Name="Order_Id" />
+    </Key>
+    <Property Name="Order_Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Orders_Id" Type="int" Nullable="false" />
+    <Property Name="Order_Name" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="Order_Creator" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="Order_PayDay" Type="nvarchar(max)" />
+    <Property Name="Order_City" Type="nvarchar(max)" />
+    <Property Name="Order_Opisanie" Type="nvarchar(max)" />
+    <Property Name="Order_Telephone" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="Order_Email" Type="nvarchar(max)" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Orders">
+    <Key>
+      <PropertyRef Name="Orders_Id" />
+    </Key>
+    <Property Name="Orders_Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Robotodatel_Id" Type="int" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Robotodatel">
+    <Key>
+      <PropertyRef Name="Robotodatel_Id" />
+    </Key>
+    <Property Name="Robotodatel_Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Robotodatel_CompanyName" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="Robotodatel_PhoneNubmer" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="Robotodatel_YurAdress" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="Robotodatel_Email" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="Robotodatel_Ogrn" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="Robotodatel_VidDeatelnosti" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="Robotodatel_ChtoDelaet" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="Robotodatel_INN" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="User_Id" Type="int" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Soiscatel">
+    <Key>
+      <PropertyRef Name="Soiscatel_Id" />
+    </Key>
+    <Property Name="Soiscatel_Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Soiscatel_Name" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="Soiscatel_LastName" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="Soiscatel_MidleName" Type="nvarchar(max)" />
+    <Property Name="Soiscatel_PhoneNubmer" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="Soicatel_Role" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="Soiscatel_Age" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="Soiscatel_Grashdanstvo" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="Soiscatel_Adress" Type="nvarchar(max)" />
+    <Property Name="Soiscatel_PayWait" Type="nvarchar(max)" />
+    <Property Name="Soiscatel_Languages" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="Soiscatel_Learns" Type="nvarchar(max)" />
+    <Property Name="Soiscatel_Skills" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="Soiscatel_WorkExpiriense" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="User_Id" Type="int" Nullable="false" />
+  </EntityType>
+  <EntityType Name="sysdiagrams">
+    <Key>
+      <PropertyRef Name="diagram_id" />
+    </Key>
+    <Property Name="name" Type="nvarchar" MaxLength="128" Nullable="false" />
+    <Property Name="principal_id" Type="int" Nullable="false" />
+    <Property Name="diagram_id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="version" Type="int" />
+    <Property Name="definition" Type="varbinary(max)" />
+  </EntityType>
+  <EntityType Name="Users">
+    <Key>
+      <PropertyRef Name="User_Id" />
+    </Key>
+    <Property Name="User_Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="User_Role" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="User_Password" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="User_Login" Type="nvarchar(max)" Nullable="false" />
+  </EntityType>
+  <Association Name="FK_Chat_Chats">
+    <End Role="Chats" Type="Self.Chats" Multiplicity="1" />
+    <End Role="Chat" Type="Self.Chat" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Chats">
+        <PropertyRef Name="Chats_Id" />
+      </Principal>
+      <Dependent Role="Chat">
+        <PropertyRef Name="Chats_Id" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Chats_Robotodatel">
+    <End Role="Robotodatel" Type="Self.Robotodatel" Multiplicity="1" />
+    <End Role="Chats" Type="Self.Chats" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Robotodatel">
+        <PropertyRef Name="Robotodatel_Id" />
+      </Principal>
+      <Dependent Role="Chats">
+        <PropertyRef Name="Robotodatel_Id" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Chats_Soiscatel">
+    <End Role="Soiscatel" Type="Self.Soiscatel" Multiplicity="1" />
+    <End Role="Chats" Type="Self.Chats" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Soiscatel">
+        <PropertyRef Name="Soiscatel_Id" />
+      </Principal>
+      <Dependent Role="Chats">
+        <PropertyRef Name="Soiscatel_Id" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Order_Orders">
+    <End Role="Orders" Type="Self.Orders" Multiplicity="1" />
+    <End Role="Order" Type="Self.Order" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Orders">
+        <PropertyRef Name="Orders_Id" />
+      </Principal>
+      <Dependent Role="Order">
+        <PropertyRef Name="Orders_Id" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Orders_Robotodatel">
+    <End Role="Robotodatel" Type="Self.Robotodatel" Multiplicity="1" />
+    <End Role="Orders" Type="Self.Orders" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Robotodatel">
+        <PropertyRef Name="Robotodatel_Id" />
+      </Principal>
+      <Dependent Role="Orders">
+        <PropertyRef Name="Robotodatel_Id" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Robotodatel_Users">
+    <End Role="Users" Type="Self.Users" Multiplicity="1" />
+    <End Role="Robotodatel" Type="Self.Robotodatel" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Users">
+        <PropertyRef Name="User_Id" />
+      </Principal>
+      <Dependent Role="Robotodatel">
+        <PropertyRef Name="User_Id" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Soiscatel_Users">
+    <End Role="Users" Type="Self.Users" Multiplicity="1" />
+    <End Role="Soiscatel" Type="Self.Soiscatel" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Users">
+        <PropertyRef Name="User_Id" />
+      </Principal>
+      <Dependent Role="Soiscatel">
+        <PropertyRef Name="User_Id" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Function Name="fn_diagramobjects" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="true" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" ReturnType="int" />
+  <Function Name="sp_alterdiagram" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="diagramname" Type="nvarchar" Mode="In" />
+    <Parameter Name="owner_id" Type="int" Mode="In" />
+    <Parameter Name="version" Type="int" Mode="In" />
+    <Parameter Name="definition" Type="varbinary(max)" Mode="In" />
+  </Function>
+  <Function Name="sp_creatediagram" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="diagramname" Type="nvarchar" Mode="In" />
+    <Parameter Name="owner_id" Type="int" Mode="In" />
+    <Parameter Name="version" Type="int" Mode="In" />
+    <Parameter Name="definition" Type="varbinary(max)" Mode="In" />
+  </Function>
+  <Function Name="sp_dropdiagram" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="diagramname" Type="nvarchar" Mode="In" />
+    <Parameter Name="owner_id" Type="int" Mode="In" />
+  </Function>
+  <Function Name="sp_helpdiagramdefinition" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="diagramname" Type="nvarchar" Mode="In" />
+    <Parameter Name="owner_id" Type="int" Mode="In" />
+  </Function>
+  <Function Name="sp_helpdiagrams" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="diagramname" Type="nvarchar" Mode="In" />
+    <Parameter Name="owner_id" Type="int" Mode="In" />
+  </Function>
+  <Function Name="sp_renamediagram" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="diagramname" Type="nvarchar" Mode="In" />
+    <Parameter Name="owner_id" Type="int" Mode="In" />
+    <Parameter Name="new_diagramname" Type="nvarchar" Mode="In" />
+  </Function>
+  <Function Name="sp_upgraddiagrams" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <EntityContainer Name="Хранилище KadrovoeAgenstvoModelContainer">
+    <EntitySet Name="Chat" EntityType="Self.Chat" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Chats" EntityType="Self.Chats" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Order" EntityType="Self.Order" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Orders" EntityType="Self.Orders" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Robotodatel" EntityType="Self.Robotodatel" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Soiscatel" EntityType="Self.Soiscatel" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="sysdiagrams" EntityType="Self.sysdiagrams" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Users" EntityType="Self.Users" Schema="dbo" store:Type="Tables" />
+    <AssociationSet Name="FK_Chat_Chats" Association="Self.FK_Chat_Chats">
+      <End Role="Chats" EntitySet="Chats" />
+      <End Role="Chat" EntitySet="Chat" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Chats_Robotodatel" Association="Self.FK_Chats_Robotodatel">
+      <End Role="Robotodatel" EntitySet="Robotodatel" />
+      <End Role="Chats" EntitySet="Chats" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Chats_Soiscatel" Association="Self.FK_Chats_Soiscatel">
+      <End Role="Soiscatel" EntitySet="Soiscatel" />
+      <End Role="Chats" EntitySet="Chats" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Order_Orders" Association="Self.FK_Order_Orders">
+      <End Role="Orders" EntitySet="Orders" />
+      <End Role="Order" EntitySet="Order" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Orders_Robotodatel" Association="Self.FK_Orders_Robotodatel">
+      <End Role="Robotodatel" EntitySet="Robotodatel" />
+      <End Role="Orders" EntitySet="Orders" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Robotodatel_Users" Association="Self.FK_Robotodatel_Users">
+      <End Role="Users" EntitySet="Users" />
+      <End Role="Robotodatel" EntitySet="Robotodatel" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Soiscatel_Users" Association="Self.FK_Soiscatel_Users">
+      <End Role="Users" EntitySet="Users" />
+      <End Role="Soiscatel" EntitySet="Soiscatel" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

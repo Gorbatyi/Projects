@@ -1,0 +1,130 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="Хранилище KadrovoeAgenstvoModelContainer" CdmEntityContainer="Entities">
+    <EntitySetMapping Name="Chat">
+      <EntityTypeMapping TypeName="KadrovoeAgenstvoModel.Chat">
+        <MappingFragment StoreEntitySet="Chat">
+          <ScalarProperty Name="Chat_Id" ColumnName="Chat_Id" />
+          <ScalarProperty Name="Chats_Id" ColumnName="Chats_Id" />
+          <ScalarProperty Name="Chat_Robo" ColumnName="Chat_Robo" />
+          <ScalarProperty Name="Chat_Soisc" ColumnName="Chat_Soisc" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Chats">
+      <EntityTypeMapping TypeName="KadrovoeAgenstvoModel.Chats">
+        <MappingFragment StoreEntitySet="Chats">
+          <ScalarProperty Name="Chats_Id" ColumnName="Chats_Id" />
+          <ScalarProperty Name="Soiscatel_Id" ColumnName="Soiscatel_Id" />
+          <ScalarProperty Name="Robotodatel_Id" ColumnName="Robotodatel_Id" />
+          <ScalarProperty Name="Chats_Name" ColumnName="Chats_Name" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Order">
+      <EntityTypeMapping TypeName="KadrovoeAgenstvoModel.Order">
+        <MappingFragment StoreEntitySet="Order">
+          <ScalarProperty Name="Order_Id" ColumnName="Order_Id" />
+          <ScalarProperty Name="Orders_Id" ColumnName="Orders_Id" />
+          <ScalarProperty Name="Order_Name" ColumnName="Order_Name" />
+          <ScalarProperty Name="Order_Creator" ColumnName="Order_Creator" />
+          <ScalarProperty Name="Order_PayDay" ColumnName="Order_PayDay" />
+          <ScalarProperty Name="Order_City" ColumnName="Order_City" />
+          <ScalarProperty Name="Order_Opisanie" ColumnName="Order_Opisanie" />
+          <ScalarProperty Name="Order_Telephone" ColumnName="Order_Telephone" />
+          <ScalarProperty Name="Order_Email" ColumnName="Order_Email" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Orders">
+      <EntityTypeMapping TypeName="KadrovoeAgenstvoModel.Orders">
+        <MappingFragment StoreEntitySet="Orders">
+          <ScalarProperty Name="Orders_Id" ColumnName="Orders_Id" />
+          <ScalarProperty Name="Robotodatel_Id" ColumnName="Robotodatel_Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Robotodatel">
+      <EntityTypeMapping TypeName="KadrovoeAgenstvoModel.Robotodatel">
+        <MappingFragment StoreEntitySet="Robotodatel">
+          <ScalarProperty Name="Robotodatel_Id" ColumnName="Robotodatel_Id" />
+          <ScalarProperty Name="Robotodatel_CompanyName" ColumnName="Robotodatel_CompanyName" />
+          <ScalarProperty Name="Robotodatel_PhoneNubmer" ColumnName="Robotodatel_PhoneNubmer" />
+          <ScalarProperty Name="Robotodatel_YurAdress" ColumnName="Robotodatel_YurAdress" />
+          <ScalarProperty Name="Robotodatel_Email" ColumnName="Robotodatel_Email" />
+          <ScalarProperty Name="Robotodatel_Ogrn" ColumnName="Robotodatel_Ogrn" />
+          <ScalarProperty Name="Robotodatel_VidDeatelnosti" ColumnName="Robotodatel_VidDeatelnosti" />
+          <ScalarProperty Name="Robotodatel_ChtoDelaet" ColumnName="Robotodatel_ChtoDelaet" />
+          <ScalarProperty Name="Robotodatel_INN" ColumnName="Robotodatel_INN" />
+          <ScalarProperty Name="User_Id" ColumnName="User_Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Soiscatel">
+      <EntityTypeMapping TypeName="KadrovoeAgenstvoModel.Soiscatel">
+        <MappingFragment StoreEntitySet="Soiscatel">
+          <ScalarProperty Name="Soiscatel_Id" ColumnName="Soiscatel_Id" />
+          <ScalarProperty Name="Soiscatel_Name" ColumnName="Soiscatel_Name" />
+          <ScalarProperty Name="Soiscatel_LastName" ColumnName="Soiscatel_LastName" />
+          <ScalarProperty Name="Soiscatel_MidleName" ColumnName="Soiscatel_MidleName" />
+          <ScalarProperty Name="Soiscatel_PhoneNubmer" ColumnName="Soiscatel_PhoneNubmer" />
+          <ScalarProperty Name="Soicatel_Role" ColumnName="Soicatel_Role" />
+          <ScalarProperty Name="Soiscatel_Age" ColumnName="Soiscatel_Age" />
+          <ScalarProperty Name="Soiscatel_Grashdanstvo" ColumnName="Soiscatel_Grashdanstvo" />
+          <ScalarProperty Name="Soiscatel_Adress" ColumnName="Soiscatel_Adress" />
+          <ScalarProperty Name="Soiscatel_PayWait" ColumnName="Soiscatel_PayWait" />
+          <ScalarProperty Name="Soiscatel_Languages" ColumnName="Soiscatel_Languages" />
+          <ScalarProperty Name="Soiscatel_Learns" ColumnName="Soiscatel_Learns" />
+          <ScalarProperty Name="Soiscatel_Skills" ColumnName="Soiscatel_Skills" />
+          <ScalarProperty Name="Soiscatel_WorkExpiriense" ColumnName="Soiscatel_WorkExpiriense" />
+          <ScalarProperty Name="User_Id" ColumnName="User_Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="sysdiagrams">
+      <EntityTypeMapping TypeName="KadrovoeAgenstvoModel.sysdiagrams">
+        <MappingFragment StoreEntitySet="sysdiagrams">
+          <ScalarProperty Name="name" ColumnName="name" />
+          <ScalarProperty Name="principal_id" ColumnName="principal_id" />
+          <ScalarProperty Name="diagram_id" ColumnName="diagram_id" />
+          <ScalarProperty Name="version" ColumnName="version" />
+          <ScalarProperty Name="definition" ColumnName="definition" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Users">
+      <EntityTypeMapping TypeName="KadrovoeAgenstvoModel.Users">
+        <MappingFragment StoreEntitySet="Users">
+          <ScalarProperty Name="User_Id" ColumnName="User_Id" />
+          <ScalarProperty Name="User_Role" ColumnName="User_Role" />
+          <ScalarProperty Name="User_Password" ColumnName="User_Password" />
+          <ScalarProperty Name="User_Login" ColumnName="User_Login" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <FunctionImportMapping FunctionImportName="sp_alterdiagram" FunctionName="Хранилище KadrovoeAgenstvoModel.sp_alterdiagram" />
+    <FunctionImportMapping FunctionImportName="sp_creatediagram" FunctionName="Хранилище KadrovoeAgenstvoModel.sp_creatediagram" />
+    <FunctionImportMapping FunctionImportName="sp_dropdiagram" FunctionName="Хранилище KadrovoeAgenstvoModel.sp_dropdiagram" />
+    <FunctionImportMapping FunctionImportName="sp_helpdiagramdefinition" FunctionName="Хранилище KadrovoeAgenstvoModel.sp_helpdiagramdefinition">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="KadrovoeAgenstvoModel.sp_helpdiagramdefinition_Result">
+          <ScalarProperty Name="version" ColumnName="version" />
+          <ScalarProperty Name="definition" ColumnName="definition" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+    <FunctionImportMapping FunctionImportName="sp_helpdiagrams" FunctionName="Хранилище KadrovoeAgenstvoModel.sp_helpdiagrams">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="KadrovoeAgenstvoModel.sp_helpdiagrams_Result">
+          <ScalarProperty Name="Database" ColumnName="Database" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="Owner" ColumnName="Owner" />
+          <ScalarProperty Name="OwnerID" ColumnName="OwnerID" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+    <FunctionImportMapping FunctionImportName="sp_renamediagram" FunctionName="Хранилище KadrovoeAgenstvoModel.sp_renamediagram" />
+    <FunctionImportMapping FunctionImportName="sp_upgraddiagrams" FunctionName="Хранилище KadrovoeAgenstvoModel.sp_upgraddiagrams" />
+  </EntityContainerMapping>
+</Mapping>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="344af43f1df44cbe9e251a917de80f1d" Name="Diagram1">
+        <EntityTypeShape EntityType="KadrovoeAgenstvoModel.Chat" Width="1.5" PointX="7.5" PointY="2.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="KadrovoeAgenstvoModel.Chats" Width="1.5" PointX="5.25" PointY="2.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="KadrovoeAgenstvoModel.Order" Width="1.5" PointX="7.5" PointY="6" IsExpanded="true" />
+        <EntityTypeShape EntityType="KadrovoeAgenstvoModel.Orders" Width="1.5" PointX="5.25" PointY="6.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="KadrovoeAgenstvoModel.Robotodatel" Width="1.5" PointX="3" PointY="2.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="KadrovoeAgenstvoModel.Soiscatel" Width="1.5" PointX="3" PointY="6.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="KadrovoeAgenstvoModel.sysdiagrams" Width="1.5" PointX="9.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="KadrovoeAgenstvoModel.Users" Width="1.5" PointX="0.75" PointY="5.875" IsExpanded="true" />
+        <AssociationConnector Association="KadrovoeAgenstvoModel.FK_Chat_Chats" ManuallyRouted="false" />
+        <AssociationConnector Association="KadrovoeAgenstvoModel.FK_Chats_Robotodatel" ManuallyRouted="false" />
+        <AssociationConnector Association="KadrovoeAgenstvoModel.FK_Chats_Soiscatel" ManuallyRouted="false" />
+        <AssociationConnector Association="KadrovoeAgenstvoModel.FK_Order_Orders" ManuallyRouted="false" />
+        <AssociationConnector Association="KadrovoeAgenstvoModel.FK_Orders_Robotodatel" ManuallyRouted="false" />
+        <AssociationConnector Association="KadrovoeAgenstvoModel.FK_Robotodatel_Users" ManuallyRouted="false" />
+        <AssociationConnector Association="KadrovoeAgenstvoModel.FK_Soiscatel_Users" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

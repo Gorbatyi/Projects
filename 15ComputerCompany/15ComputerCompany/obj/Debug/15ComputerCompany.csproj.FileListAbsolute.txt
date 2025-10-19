@@ -1,0 +1,82 @@
+G:\C# Repos\15ComputerCompany\15ComputerCompany\bin\Debug\15ComputerCompany.exe.config
+G:\C# Repos\15ComputerCompany\15ComputerCompany\bin\Debug\15ComputerCompany.exe
+G:\C# Repos\15ComputerCompany\15ComputerCompany\bin\Debug\15ComputerCompany.pdb
+G:\C# Repos\15ComputerCompany\15ComputerCompany\obj\Debug\15ComputerCompany.csproj.AssemblyReference.cache
+G:\C# Repos\15ComputerCompany\15ComputerCompany\obj\Debug\15ComputerCompany.csproj.SuggestedBindingRedirects.cache
+G:\C# Repos\15ComputerCompany\15ComputerCompany\obj\Debug\MainWindow.g.cs
+G:\C# Repos\15ComputerCompany\15ComputerCompany\obj\Debug\App.g.cs
+G:\C# Repos\15ComputerCompany\15ComputerCompany\obj\Debug\15ComputerCompany_MarkupCompile.cache
+G:\C# Repos\15ComputerCompany\15ComputerCompany\obj\Debug\15ComputerCompany_MarkupCompile.lref
+G:\C# Repos\15ComputerCompany\15ComputerCompany\obj\Debug\MainWindow.baml
+G:\C# Repos\15ComputerCompany\15ComputerCompany\obj\Debug\15ComputerCompany.g.resources
+G:\C# Repos\15ComputerCompany\15ComputerCompany\obj\Debug\_15ComputerCompany.Properties.Resources.resources
+G:\C# Repos\15ComputerCompany\15ComputerCompany\obj\Debug\15ComputerCompany.csproj.GenerateResource.cache
+G:\C# Repos\15ComputerCompany\15ComputerCompany\obj\Debug\15ComputerCompany.csproj.CoreCompileInputs.cache
+G:\C# Repos\15ComputerCompany\15ComputerCompany\obj\Debug\15ComputerCompany.exe
+G:\C# Repos\15ComputerCompany\15ComputerCompany\obj\Debug\15ComputerCompany.pdb
+G:\C# Repos\15ComputerCompany\15ComputerCompany\obj\Debug\Administrator.g.cs
+G:\C# Repos\15ComputerCompany\15ComputerCompany\obj\Debug\Orders_Spisoc.g.cs
+G:\C# Repos\15ComputerCompany\15ComputerCompany\obj\Debug\Order_Create.g.cs
+G:\C# Repos\15ComputerCompany\15ComputerCompany\obj\Debug\Profile.g.cs
+G:\C# Repos\15ComputerCompany\15ComputerCompany\obj\Debug\Registration.g.cs
+G:\C# Repos\15ComputerCompany\15ComputerCompany\obj\Debug\User.g.cs
+G:\C# Repos\15ComputerCompany\15ComputerCompany\obj\Debug\Administrator.baml
+G:\C# Repos\15ComputerCompany\15ComputerCompany\obj\Debug\Orders_Spisoc.baml
+G:\C# Repos\15ComputerCompany\15ComputerCompany\obj\Debug\Order_Create.baml
+G:\C# Repos\15ComputerCompany\15ComputerCompany\obj\Debug\Profile.baml
+G:\C# Repos\15ComputerCompany\15ComputerCompany\obj\Debug\Registration.baml
+G:\C# Repos\15ComputerCompany\15ComputerCompany\obj\Debug\User.baml
+G:\C# Repos\15ComputerCompany\15ComputerCompany\obj\Debug\Order_Redactor.g.cs
+G:\C# Repos\15ComputerCompany\15ComputerCompany\obj\Debug\15ComputerCompany_Content.g.cs
+G:\C# Repos\15ComputerCompany\15ComputerCompany\bin\Debug\EntityFramework.dll
+G:\C# Repos\15ComputerCompany\15ComputerCompany\bin\Debug\EntityFramework.SqlServer.dll
+G:\C# Repos\15ComputerCompany\15ComputerCompany\bin\Debug\EntityFramework.xml
+G:\C# Repos\15ComputerCompany\15ComputerCompany\bin\Debug\EntityFramework.SqlServer.xml
+G:\C# Repos\15ComputerCompany\15ComputerCompany\bin\Debug\ru\EntityFramework.resources.dll
+G:\C# Repos\15ComputerCompany\15ComputerCompany\obj\Debug\Order_Redactor.baml
+G:\C# Repos\15ComputerCompany\15ComputerCompany\obj\Debug\15ComputerCompany.csproj.CopyComplete
+G:\C# Repos\15ComputerCompany\15ComputerCompany\obj\Debug\Order_Smotr.g.cs
+G:\C# Repos\15ComputerCompany\15ComputerCompany\obj\Debug\Order_Smotr.baml
+G:\C# Repos\15ComputerCompany\15ComputerCompany\obj\Debug\Chatt.g.cs
+G:\C# Repos\15ComputerCompany\15ComputerCompany\obj\Debug\Chatt.baml
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\bin\Debug\15ComputerCompany.exe.config
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\bin\Debug\15ComputerCompany.exe
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\bin\Debug\15ComputerCompany.pdb
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\bin\Debug\EntityFramework.dll
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\bin\Debug\EntityFramework.SqlServer.dll
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\bin\Debug\EntityFramework.xml
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\bin\Debug\EntityFramework.SqlServer.xml
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\bin\Debug\ru\EntityFramework.resources.dll
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\obj\Debug\15ComputerCompany.csproj.AssemblyReference.cache
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\obj\Debug\15ComputerCompany.exe.config
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\obj\Debug\Administrator.g.cs
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\obj\Debug\Chatt.g.cs
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\obj\Debug\MainWindow.g.cs
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\obj\Debug\Orders_Spisoc.g.cs
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\obj\Debug\Order_Create.g.cs
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\obj\Debug\Order_Redactor.g.cs
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\obj\Debug\Order_Smotr.g.cs
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\obj\Debug\Profile.g.cs
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\obj\Debug\Registration.g.cs
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\obj\Debug\User.g.cs
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\obj\Debug\App.g.cs
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\obj\Debug\15ComputerCompany_Content.g.cs
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\obj\Debug\15ComputerCompany_MarkupCompile.cache
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\obj\Debug\15ComputerCompany_MarkupCompile.lref
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\obj\Debug\Administrator.baml
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\obj\Debug\Chatt.baml
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\obj\Debug\MainWindow.baml
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\obj\Debug\Orders_Spisoc.baml
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\obj\Debug\Order_Create.baml
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\obj\Debug\Order_Redactor.baml
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\obj\Debug\Order_Smotr.baml
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\obj\Debug\Profile.baml
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\obj\Debug\Registration.baml
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\obj\Debug\User.baml
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\obj\Debug\15ComputerCompany.g.resources
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\obj\Debug\_15ComputerCompany.Properties.Resources.resources
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\obj\Debug\15ComputerCompany.csproj.GenerateResource.cache
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\obj\Debug\15ComputerCompany.csproj.CoreCompileInputs.cache
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\obj\Debug\15Comput.E4D17A55.Up2Date
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\obj\Debug\15ComputerCompany.exe
+E:\BackUp\Projects\15ComputerCompany\15ComputerCompany\obj\Debug\15ComputerCompany.pdb
